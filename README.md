@@ -1,16 +1,21 @@
-## Hi there 👋
+## 👋 Hola, soy Lucila
 
-<!--
-**lucilabanchio/lucilabanchio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Licenciada en Biotecnología  
+📊 Estudiante de Data Science (CoderHouse)  
+🔬 Experiencia en laboratorio e investigación  
+📈 Interesada en análisis de datos, Power BI y Python
 
-Here are some ideas to get you started:
+### 🛠️ Herramientas
+- Power BI
+- Python (Pandas, Matplotlib)
+- Google Colab
+- Excel
+- SQL (básico)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Proyectos
+- Dashboards en Power BI
+- Análisis exploratorio de datos en Python
+
+📫 **Contacto**
+- LinkedIn: www.linkedin.com/in/lucila-banchio-
+
